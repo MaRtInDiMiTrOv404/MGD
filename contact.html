@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#070b1a" />
+  <title>Контакт — Мартин Генадиев Димитров</title>
+  <meta name="description" content="Свържи се с Мартин Генадиев Димитров за уеб, маркетинг, игри, блокчейн и сигурност. Отговор в рамките на 24 часа." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%238b5cf6'/%3E%3Cstop offset='0.5' stop-color='%23d946ef'/%3E%3Cstop offset='1' stop-color='%2306b6d4'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='100' height='100' rx='24' fill='url(%23g)'/%3E%3Ctext x='50' y='68' font-family='Arial' font-size='52' font-weight='bold' fill='white' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/animations.css" />
+  <style>
+    .budget-chips { display:flex; flex-wrap:wrap; gap:0.5rem; margin-top:0.4rem; }
+    .budget-chips label { display:inline-flex; align-items:center; gap:0.4rem; padding:0.5rem 0.9rem; border-radius:var(--r-pill); border:1px solid var(--border-strong); background:var(--surface); font-size:0.85rem; color:var(--text-muted); cursor:pointer; transition:all var(--t-fast); }
+    .budget-chips input { display:none; }
+    .budget-chips input:checked + span { color:#fff; }
+    .budget-chips label:has(input:checked) { border-color:var(--violet); background:var(--grad-main-soft); color:#fff; }
+    .map-card { position:relative; border-radius:var(--r-lg); overflow:hidden; border:1px solid var(--border-strong); aspect-ratio:16/10; background:var(--grad-main-soft); display:grid; place-items:center; }
+    .map-card .pin { display:flex; flex-direction:column; align-items:center; gap:0.4rem; color:#fff; }
+    .map-card .pin .pdot { width:18px; height:18px; border-radius:50%; background:var(--grad-main); box-shadow:0 0 30px rgba(139,92,246,0.8); animation:pulse 2s infinite; }
+    .map-card .pin b { font-family:"Space Grotesk",sans-serif; }
+    .map-card .grid-lines { position:absolute; inset:0; background-image: linear-gradient(rgba(255,255,255,0.05) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.05) 1px, transparent 1px); background-size: 40px 40px; }
+  </style>
+</head>
+<body>
+  <div class="loader" aria-hidden="true"><div class="ring"></div><div class="name">Martin G. Dimitrov</div></div>
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <canvas id="particles" aria-hidden="true"></canvas>
+  <div class="bg-mesh" aria-hidden="true"><span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="brand" aria-label="Начало"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20V6l6 8 6-8v14"/><path d="M21 4v16"/></svg></span><span>Martin Dimitrov<small>Full-Stack · Digital</small></span></a>
+      <nav class="nav-links" aria-label="Главна навигация"><a href="index.html">Начало</a><a href="services.html">Услуги</a><a href="about.html">За мен</a><a href="portfolio.html">Портфолио</a><a href="contact.html">Контакт</a></nav>
+      <a href="contact.html" class="btn btn-primary nav-cta" data-magnetic>Свържи се<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <button class="hamburger" aria-label="Меню" aria-expanded="false"><span></span></button>
+    </div>
+  </header>
+
+  <nav class="mobile-menu" aria-label="Мобилна навигация">
+    <a href="index.html"><span class="idx">01</span> Начало</a>
+    <a href="services.html"><span class="idx">02</span> Услуги</a>
+    <a href="about.html"><span class="idx">03</span> За мен</a>
+    <a href="portfolio.html"><span class="idx">04</span> Портфолио</a>
+    <a href="contact.html"><span class="idx">05</span> Контакт</a>
+    <div class="menu-foot"><a href="mailto:hello@martindimitrov.dev" style="font-size:0.95rem; color:var(--text-muted);">hello@martindimitrov.dev</a><a href="contact.html" class="btn btn-primary" style="align-self:flex-start;">Започни проект</a></div>
+  </nav>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div>
+          <span class="eyebrow reveal">Контакт</span>
+          <h1 class="reveal d1">Да създадем <span class="gradient-text">нещо страхотно</span></h1>
+          <p class="reveal d2">Разкажи ми за проекта си. Отговарям в рамките на 24 часа с план, срок и оферта.</p>
+        </div>
+        <div class="breadcrumb reveal d3"><a href="index.html">Начало</a><span class="sep">/</span><span>Контакт</span></div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:clamp(1rem,3vw,2rem);">
+      <div class="container">
+        <div class="contact-grid">
+          <!-- Info -->
+          <div class="reveal">
+            <h2 style="font-size:clamp(1.4rem,3.5vw,1.8rem); margin-bottom:0.6rem;">Директен контакт</h2>
+            <p style="margin-bottom:1rem;">Предпочиташ да говорим директно? Избери най-удобния за теб канал.</p>
+
+            <div class="info-item">
+              <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></span>
+              <div><b>Имейл</b><a href="mailto:hello@martindimitrov.dev">hello@martindimitrov.dev</a></div>
+            </div>
+            <div class="info-item">
+              <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+              <div><b>Телефон</b><a href="tel:+359888123456">+359 888 123 456</a></div>
+            </div>
+            <div class="info-item">
+              <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+              <div><b>Локация</b><span>София, България · работя дистанционно с клиенти в EU</span></div>
+            </div>
+            <div class="info-item">
+              <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span>
+              <div><b>Време за отговор</b><span>В рамките на 24 часа (работни дни)</span></div>
+            </div>
+
+            <div class="socials" style="margin-top:1.4rem;">
+              <a href="#" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.2.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17 4.6 18 4.9 18 4.9c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1.1.8 2.2v3.3c0 .4.2.7.8.6 4.6-1.5 7.9-5.8 7.9-10.9C23.5 5.7 18.3.5 12 .5z"/></svg></a>
+              <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 2h-17A1.5 1.5 0 0 0 2 3.5v17A1.5 1.5 0 0 0 3.5 22h17a1.5 1.5 0 0 0 1.5-1.5v-17A1.5 1.5 0 0 0 20.5 2zM8 19H5v-9h3v9zM6.5 8.3a1.8 1.8 0 1 1 0-3.6 1.8 1.8 0 0 1 0 3.6zM19 19h-3v-4.7c0-1.1-.4-1.9-1.4-1.9-.8 0-1.2.5-1.4 1.1-.1.2-.1.4-.1.7V19h-3v-9h3v1.3c.4-.6 1.1-1.5 2.7-1.5 2 0 3.5 1.3 3.5 4.1V19z"/></svg></a>
+              <a href="#" aria-label="X"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.2 2H21l-6.5 7.4L22 22h-6.8l-4.7-6.2L4.9 22H2l7-8L2 2h6.9l4.3 5.7L18.2 2zm-1.2 18h1.6L7.1 3.6H5.4L17 20z"/></svg></a>
+            </div>
+
+            <div class="map-card" style="margin-top:1.6rem;">
+              <div class="grid-lines"></div>
+              <div class="pin">
+                <span class="pdot"></span>
+                <b>София, България</b>
+                <span style="font-size:0.8rem; color:var(--text-dim);">UTC+2 · дистанционно в EU</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Form -->
+          <div class="card reveal d1" style="padding:clamp(1.6rem,4vw,2.4rem);">
+            <h2 style="font-size:clamp(1.4rem,3.5vw,1.8rem); margin-bottom:0.4rem;">Изпрати съобщение</h2>
+            <p style="margin-bottom:1.6rem; font-size:0.92rem;">Колкото повече детайли, толкова по-точна ще е офертата.</p>
+
+            <form id="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="name">Име *</label>
+                  <input type="text" id="name" name="name" class="form-control" placeholder="Твоето име" required />
+                  <div class="field-error" aria-live="polite"></div>
+                </div>
+                <div class="form-group">
+                  <label for="email">Имейл *</label>
+                  <input type="email" id="email" name="email" class="form-control" placeholder="ti@email.com" required />
+                  <div class="field-error" aria-live="polite"></div>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="subject">Относно</label>
+                <select id="subject" name="subject" class="form-control">
+                  <option>Уеб разработка</option>
+                  <option>Meta Ads маркетинг</option>
+                  <option>Разработка на игри</option>
+                  <option>Смарт договори / Web3</option>
+                  <option>Бази данни</option>
+                  <option>Етично хакерство / Одит</option>
+                  <option>Full-Stack продукт</option>
+                  <option>Linux / DevOps</option>
+                  <option>Shopify магазин</option>
+                  <option>WordPress сайт</option>
+                  <option>Друго</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label>Бюджет</label>
+                <div class="budget-chips">
+                  <label><input type="radio" name="budget" value="under1k" /><span>до 1000 лв</span></label>
+                  <label><input type="radio" name="budget" value="1-3k" checked /><span>1000–3000 лв</span></label>
+                  <label><input type="radio" name="budget" value="3-10k" /><span>3000–10000 лв</span></label>
+                  <label><input type="radio" name="budget" value="10k+" /><span>10000+ лв</span></label>
+                  <label><input type="radio" name="budget" value="tbd" /><span>Още не знам</span></label>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Съобщение *</label>
+                <textarea id="message" name="message" class="form-control" placeholder="Разкажи ми какво искаш да постигнеш, какъв е срокът и какви са целите..." required></textarea>
+                <div class="field-error" aria-live="polite"></div>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-lg" style="width:100%;" data-magnetic>
+                Изпрати съобщение
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              </button>
+              <p class="form-note">Чрез изпращане се съгласяваш да се свържа с теб по имейл. Без спам, обещавам.</p>
+
+              <div class="form-success">
+                <svg viewBox="0 0 24 24" width="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                Благодаря! Съобщението е изпратено. Ще се свържа с теб в рамките на 24 часа.
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head center">
+          <span class="eyebrow reveal">Въпроси</span>
+          <h2 class="reveal d1" style="margin-top:1rem;">Често задавани</h2>
+        </div>
+        <div style="max-width:760px; margin:0 auto; display:grid; gap:0.8rem;">
+          <div class="faq-item reveal">
+            <button class="faq-q">Колко време отнема един проект?<span class="plus"></span></button>
+            <div class="faq-a"><p>Лендинг — 1–2 седмици, бизнес сайт — 2–4 седмици, по-сложни платформи — 6–12 седмици. Винаги уточняваме точен срок преди старта.</p></div>
+          </div>
+          <div class="faq-item reveal d1">
+            <button class="faq-q">Работиш ли с договор и фактура?<span class="plus"></span></button>
+            <div class="faq-a"><p>Да, всички проекти са с договор и фактура. Плащанията са на етапи — обично 50% аванс и 50% при предаване.</p></div>
+          </div>
+          <div class="faq-item reveal d2">
+            <button class="faq-q">Предлагаш ли поддръжка след старта?<span class="plus"></span></button>
+            <div class="faq-a"><p>Разбира се. Имам месечни пакети за поддръжка — ъпдейти, мониторинг, бекъп и малки промени. Можеш да спреш по всяко време.</p></div>
+          </div>
+          <div class="faq-item reveal">
+            <button class="faq-q">Можеш ли да поемеш целия проект — дизайн, код, хостинг?<span class="plus"></span></button>
+            <div class="faq-a"><p>Да, това е предпочитаният ми начин. Така имаш една точка на контакт и едно качество. Ако имаш свой дизайнер, се адаптирам.</p></div>
+          </div>
+          <div class="faq-item reveal d1">
+            <button class="faq-q">Работиш ли с клиенти извън България?<span class="plus"></span></button>
+            <div class="faq-a"><p>Да, работя дистанционно с клиенти в цяла Европа. Комуникацията е на български, английски или руски.</p></div>
+          </div>
+          <div class="faq-item reveal d2">
+            <button class="faq-q">Гарантираш ли сигурност на проекта?<span class="plus"></span></button>
+            <div class="faq-a"><p>Да. Като етичен хакер, сигурността е вградена в процеса. За критични системи предлагам и отделен одит.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20V6l6 8 6-8v14"/><path d="M21 4v16"/></svg></span><span>Martin Dimitrov<small>Full-Stack · Digital</small></span></a>
+          <p>Дигитални решения от идея до растеж. Уеб, маркетинг, игри, блокчейн и сигурност — под един покрив.</p>
+          <div class="socials">
+            <a href="#" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.2.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17 4.6 18 4.9 18 4.9c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1.1.8 2.2v3.3c0 .4.2.7.8.6 4.6-1.5 7.9-5.8 7.9-10.9C23.5 5.7 18.3.5 12 .5z"/></svg></a>
+            <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 2h-17A1.5 1.5 0 0 0 2 3.5v17A1.5 1.5 0 0 0 3.5 22h17a1.5 1.5 0 0 0 1.5-1.5v-17A1.5 1.5 0 0 0 20.5 2zM8 19H5v-9h3v9zM6.5 8.3a1.8 1.8 0 1 1 0-3.6 1.8 1.8 0 0 1 0 3.6zM19 19h-3v-4.7c0-1.1-.4-1.9-1.4-1.9-.8 0-1.2.5-1.4 1.1-.1.2-.1.4-.1.7V19h-3v-9h3v1.3c.4-.6 1.1-1.5 2.7-1.5 2 0 3.5 1.3 3.5 4.1V19z"/></svg></a>
+            <a href="#" aria-label="X"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.2 2H21l-6.5 7.4L22 22h-6.8l-4.7-6.2L4.9 22H2l7-8L2 2h6.9l4.3 5.7L18.2 2zm-1.2 18h1.6L7.1 3.6H5.4L17 20z"/></svg></a>
+            <a href="mailto:hello@martindimitrov.dev" aria-label="Имейл"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></a>
+          </div>
+        </div>
+        <div class="footer-col"><h5>Навигация</h5><a href="index.html">Начало</a><a href="services.html">Услуги</a><a href="about.html">За мен</a><a href="portfolio.html">Портфолио</a><a href="contact.html">Контакт</a></div>
+        <div class="footer-col"><h5>Услуги</h5><a href="services.html#web">Уеб разработка</a><a href="services.html#meta">Meta Ads</a><a href="services.html#games">Игри</a><a href="services.html#web3">Смарт договори</a><a href="services.html#security">Сигурност</a></div>
+        <div class="footer-col"><h5>Контакт</h5><a href="mailto:martooowe1@gmail.com">martooowe1@gmail.com</a><a href="tel:+359876966886">+359 876966886</a><a href="#">София, България</a><a href="contact.html">Запази разговор</a></div>
+      </div>
+      <div class="footer-bottom"><span>© <span id="year">2025</span> Мартин Генадиев Димитров. Всички права запазени.</span><span>Направено с внимание към детайла · Pure HTML / CSS / JS</span></div>
+    </div>
+  </footer>
+
+  <button class="to-top" aria-label="Нагоре"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#070b1a" />
+  <title>Мартин Генадиев Димитров — Full-Stack & Дигитални Решения</title>
+  <meta name="description" content="Мартин Генадиев Димитров — full-stack разработчик и дигитален инженер. Уеб сайтове, Meta Ads, игри (Unity/Godot), смарт договори (Solidity), бази данни, етично хакерство, Linux, Shopify и WordPress." />
+  <meta name="author" content="Мартин Генадиев Димитров" />
+  <meta name="keywords" content="full-stack, уеб разработка, meta ads, unity, godot, solidity, web3, postgresql, етично хакерство, linux, shopify, wordpress, мартин димитров" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Мартин Генадиев Димитров — Full-Stack & Дигитални Решения" />
+  <meta property="og:description" content="От идеи до работещи продукти. Уеб, маркетинг, игри, блокчейн и сигурност." />
+  <meta property="og:image" content="assets/images/martin.jpg" />
+  <meta property="og:locale" content="bg_BG" />
+
+  <!-- Favicon (inline SVG) -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%238b5cf6'/%3E%3Cstop offset='0.5' stop-color='%23d946ef'/%3E%3Cstop offset='1' stop-color='%2306b6d4'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='100' height='100' rx='24' fill='url(%23g)'/%3E%3Ctext x='50' y='68' font-family='Arial' font-size='52' font-weight='bold' fill='white' text-anchor='middle'%3EM%3C/text%3E%3C/svg%3E" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/animations.css" />
+</head>
+<body>
+  <!-- Loader -->
+  <div class="loader" aria-hidden="true">
+    <div class="ring"></div>
+    <div class="name">Martin G. Dimitrov</div>
+  </div>
+
+  <!-- Scroll progress -->
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Background layers -->
+  <canvas id="particles" aria-hidden="true"></canvas>
+  <div class="bg-mesh" aria-hidden="true">
+    <span class="blob b1"></span>
+    <span class="blob b2"></span>
+    <span class="blob b3"></span>
+  </div>
+
+  <!-- Custom cursor -->
+  <div class="cursor-ring" aria-hidden="true"></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container nav">
+      <a href="index.html" class="brand" aria-label="Начало — Мартин Генадиев Димитров">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20V6l6 8 6-8v14"/><path d="M21 4v16"/></svg>
+        </span>
+        <span>
+          Martin Dimitrov
+          <small>Full-Stack · Digital</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Главна навигация">
+        <a href="index.html">Начало</a>
+        <a href="services.html">Услуги</a>
+        <a href="about.html">За мен</a>
+        <a href="portfolio.html">Портфолио</a>
+        <a href="contact.html">Контакт</a>
+      </nav>
+
+      <a href="contact.html" class="btn btn-primary nav-cta" data-magnetic>
+        Свържи се
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+
+      <button class="hamburger" aria-label="Меню" aria-expanded="false">
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile menu -->
+  <nav class="mobile-menu" aria-label="Мобилна навигация">
+    <a href="index.html"><span class="idx">01</span> Начало</a>
+    <a href="services.html"><span class="idx">02</span> Услуги</a>
+    <a href="about.html"><span class="idx">03</span> За мен</a>
+    <a href="portfolio.html"><span class="idx">04</span> Портфолио</a>
+    <a href="contact.html"><span class="idx">05</span> Контакт</a>
+    <div class="menu-foot">
+      <a href="mailto:hello@martindimitrov.dev" style="font-size:0.95rem; color:var(--text-muted);">hello@martindimitrov.dev</a>
+      <a href="contact.html" class="btn btn-primary" style="align-self:flex-start;">Започни проект</a>
+    </div>
+  </nav>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <span class="eyebrow reveal">Дигитален инженер · София, BG</span>
+          <h1 class="reveal d1">
+            <span class="gradient-text">Мартин Генадиев</span><br />
+            Димитров
+          </h1>
+          <div class="type-line reveal d2" data-phrases='["Full-Stack разработка","Meta Ads маркетинг","Unity & Godot игри","Solidity смарт договори","Етично хакерство","Linux инженерия","Shopify & WordPress"]'></div>
+          <p class="lead reveal d3">
+            Превръщам сложни идеи в работещи дигитални продукти — от бързи
+            бизнес сайтове и маркетинг кампании до игри, блокчейн и сигурност.
+            Един партньор за всичко дигитално.
+          </p>
+          <div class="hero-actions reveal d4">
+            <a href="services.html" class="btn btn-primary btn-lg" data-magnetic>
+              Виж услугите
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a href="portfolio.html" class="btn btn-ghost btn-lg" data-magnetic>Портфолио</a>
+          </div>
+          <div class="hero-meta reveal d5">
+            <div class="meta-item"><b>120+</b><span>Завършени проекта</span></div>
+            <div class="meta-item"><b>10</b><span>направления</span></div>
+            <div class="meta-item"><b>7г</b><span>опит</span></div>
+            <div class="meta-item"><b>24/7</b><span>поддръжка</span></div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal d3">
+          <span class="hero-glow"></span>
+          <span class="hero-ring"></span>
+          <div class="hero-photo">
+            <img src="assets/images/martin.jpg" alt="Мартин Генадиев Димитров — full-stack разработчик и дигитален инженер" width="420" height="525" fetchpriority="high" />
+          </div>
+          <span class="floating-chip c1">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            Full-Stack
+          </span>
+          <span class="floating-chip c2">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 7l10 5 10-5-10-5z"/><path d="m2 17 10 5 10-5M2 12l10 5 10-5"/></svg>
+            Web3
+          </span>
+          <span class="floating-chip c3">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            Security
+          </span>
+        </div>
+      </div>
+
+      <div class="scroll-hint container" aria-hidden="true">
+        <div class="mouse"></div>
+        Скролнете надолу
+      </div>
+    </section>
+
+    <!-- Marquee -->
+    <section class="marquee" aria-label="Технологии">
+      <div class="marquee-track">
+        <span class="marquee-item">React / Next.js<span class="dot"></span></span>
+        <span class="marquee-item">Node.js<span class="dot"></span></span>
+        <span class="marquee-item">Unity / Godot<span class="dot"></span></span>
+        <span class="marquee-item">Solidity<span class="dot"></span></span>
+        <span class="marquee-item">PostgreSQL<span class="dot"></span></span>
+        <span class="marquee-item">Linux / DevOps<span class="dot"></span></span>
+        <span class="marquee-item">Meta Ads<span class="dot"></span></span>
+        <span class="marquee-item">Shopify<span class="dot"></span></span>
+        <span class="marquee-item">WordPress<span class="dot"></span></span>
+        <!-- duplicate for seamless loop -->
+        <span class="marquee-item">React / Next.js<span class="dot"></span></span>
+        <span class="marquee-item">Node.js<span class="dot"></span></span>
+        <span class="marquee-item">Unity / Godot<span class="dot"></span></span>
+        <span class="marquee-item">Solidity<span class="dot"></span></span>
+        <span class="marquee-item">PostgreSQL<span class="dot"></span></span>
+        <span class="marquee-item">Linux / DevOps<span class="dot"></span></span>
+        <span class="marquee-item">Meta Ads<span class="dot"></span></span>
+        <span class="marquee-item">Shopify<span class="dot"></span></span>
+        <span class="marquee-item">WordPress<span class="dot"></span></span>
+      </div>
+    </section>
+
+    <!-- About teaser -->
+    <section class="section" id="about-teaser">
+      <div class="container about-grid">
+        <div class="about-photo reveal">
+          <img src="assets/images/martin.jpg" alt="Мартин Генадиев Димитров" width="420" height="525" loading="lazy" />
+          <span class="badge"><span class="live"></span> Достъпен за проекти</span>
+        </div>
+        <div>
+          <span class="eyebrow reveal">За мен</span>
+          <h2 class="reveal d1" style="margin:1rem 0 1.2rem;">Инженер, който мисли в продукти, не само в код</h2>
+          <p class="reveal d2">
+            Здравейте, аз съм Мартин — full-stack инженер с фокус върху
+            производителността, сигурността и дизайна. Работя по цялостни
+            дигитални решения: от първата линия код до реални клиенти и
+            измерими резултати.
+          </p>
+          <p class="reveal d2" style="margin-top:0.8rem;">
+            Вярвам, че добрият софтуер е невидим — той просто работи. Затова
+            обичам clean архитектури, бързи интерфейси и сигурни системи.
+          </p>
+
+          <div class="reveal d3" style="margin-top:1.6rem;">
+            <div class="skill-row">
+              <div class="skill-top"><b>Full-Stack & Уеб</b><span>96%</span></div>
+              <div class="skill-bar"><i data-value="96"></i></div>
+            </div>
+            <div class="skill-row">
+              <div class="skill-top"><b>Блокчейн / Solidity</b><span>88%</span></div>
+              <div class="skill-bar"><i data-value="88"></i></div>
+            </div>
+            <div class="skill-row">
+              <div class="skill-top"><b>Игри (Unity / Godot)</b><span>85%</span></div>
+              <div class="skill-bar"><i data-value="85"></i></div>
+            </div>
+            <div class="skill-row">
+              <div class="skill-top"><b>Сигурност / Linux</b><span>91%</span></div>
+              <div class="skill-bar"><i data-value="91"></i></div>
+            </div>
+          </div>
+
+          <a href="about.html" class="btn btn-ghost reveal d4" style="margin-top:1.6rem;" data-magnetic>
+            Научи повече за мен
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head center">
+          <span class="eyebrow reveal">Услуги</span>
+          <h2 class="reveal d1" style="margin-top:1rem;">Десет направления. Един изпълнител.</h2>
+          <p class="reveal d2">
+            Всичко необходимо, за да израсне бизнесът ти онлайн — под един покрив
+            и с едно качество.
+          </p>
+        </div>
+
+        <div class="grid services-grid">
+          <!-- 1 Web dev -->
+          <article class="card service-card reveal" data-tilt>
+            <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div>
+            <h3>Уеб разработка</h3>
+            <p>Бързи, модерни сайтове за услуги и бизнес — от лендинг до портали с резервации и CRM.</p>
+            <div class="service-tags"><span class="tag">Next.js</span><span class="tag">SEO</span><span class="tag">PWA</span></div>
+            <a href="services.html#web" class="service-link">Виж повече <svg viewBox="0 0 24 24" width="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </article>
+
+          <!-- 2 Meta Ads -->
+          <article class="card service-card reveal d1" data-tilt>
+            <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l18-5v12L3 13v-2z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg></div>
+            <h3>Маркетинг с Meta Ads</h3>
+            <p>Кампании във Facebook & Instagram, които носят реални клиенти, а не просто харесвания.</p>
+            <div class="service-tags"><span class="tag">Facebook</span><span class="tag">Instagram</span><span class="tag">ROI</span></div>
+            <a href="services.html#meta" class="service-link">Виж повече <svg viewBox="0 0 24 24" width="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </article>
+
+          <!-- 3 Games -->
+          <article class="card service-card reveal d2" data-tilt>
+            <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="6" y1="11" x2="10" y2="11"/><line x1="8" y1="9" x2="8" y2="13"/><line x1="15" y1="12" x2="15.01" y2="12"/><line x1="18" y1="10" x2="18.01" y2="10"/><path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59c-.006.052-.01.101-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258A4 4 0 0 0 17.32 5z"/></svg></div>
+            <h3>Разработка на игри</h3>
+            <p>2D/3D игри с Unity и Godot — мобилни, уеб и десктоп, с монетизация и публикуване.</p>
+            <div class="service-tags"><span class="tag">Unity</span><span class="tag">Godot</span><span class="tag">C#</span></div>
+            <a href="services.html#games" class="service-link">Виж повече <svg viewBox="0 0 24 24" width="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </article>
+
+          <!-- 4 Solidity -->
+          <article class="card service-card reveal" data-tilt>
+            <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 7l10 5 10-5-10-5z"/><path d="m2 17 10 5 10-5M2 12l10 5 10-5"/></svg></div>
+            <h3>Смарт договори</h3>
+            <p>Solidity договори, одити и dApps върху Ethereum, Polygon и Base — сигурни и оптимизирани.</p>
+            <div class="service-tags"><span class="tag">Solidity</span><span class="tag">Hardhat</span><span class="tag">Web3</span></div>
+            <a href="services.html#web3" class="service-link">Виж повече <svg viewBox="0 0 24 24" width="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </article>
+
+          <!-- 5 Databases -->
+          <article class="card service-card reveal d1" data-tilt>
+            <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></svg></div>
+            <h3>Бази данни</h3>
+            <p>Моделиране, оптимизация и миграции — SQL, SQLite, PostgreSQL с висока производителност.</p>
+            <div class="service-tags"><span class="tag">PostgreSQL</span><span class="tag">SQLite</span><span class="tag">SQL</span></div>
+            <a href="services.html#db" class="service-link">Виж повече <svg viewBox="0 0 24 24" width="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </article>
+
+          <!-- 6 Ethical hacking -->
+          <article class="card service-card reveal d2" data-tilt>
+            <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></div>
+            <h3>Етично хакерство</h3>
+            <p>Тестване за проникване, одит на сигурност и защита на приложенията ти от реални атаки.</p>
+            <div class="service-tags"><span class="tag">Pentest</span><span class="tag">Audit</span><span class="tag">OSCP</span></div>
+            <a href="services.html#security" class="service-link">Виж повече <svg viewBox="0 0 24 24" width="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </article>
+
+          <!-- 7 Full-stack -->
+          <article class="card service-card reveal" data-tilt>
+            <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></div>
+            <h3>Full-Stack разработка</h3>
+            <p>End-to-end продукти — frontend, backend, API, инфраструктура и CI/CD под ключ.</p>
+            <div class="service-tags"><span class="tag">React</span><span class="tag">Node</span><span class="tag">API</span></div>
+            <a href="services.html#fullstack" class="service-link">Виж повече <svg viewBox="0 0 24 24" width="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </article>
+
+          <!-- 8 Linux -->
+          <article class="card service-card reveal d1" data-tilt>
+            <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4M2 9h20"/></svg></div>
+            <h3>Linux специализация</h3>
+            <p>Администрация на сървъри, DevOps, Docker, автоматизация и хостинг на твоите системи.</p>
+            <div class="service-tags"><span class="tag">Debian</span><span class="tag">Docker</span><span class="tag">CI/CD</span></div>
+            <a href="services.html#linux" class="service-link">Виж повече <svg viewBox="0 0 24 24" width="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </article>
+
+          <!-- 9 Shopify -->
+          <article class="card service-card reveal d2" data-tilt>
+            <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg></div>
+            <h3>Shopify</h3>
+            <p>Онлайн магазини, които продават — тема, apps, платежни методи и оптимизация за конверсии.</p>
+            <div class="service-tags"><span class="tag">eCommerce</span><span class="tag">Liquid</span><span class="tag">CRO</span></div>
+            <a href="services.html#shopify" class="service-link">Виж повече <svg viewBox="0 0 24 24" width="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </article>
+
+          <!-- 10 WordPress -->
+          <article class="card service-card reveal" data-tilt>
+            <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div>
+            <h3>WordPress</h3>
+            <p>Сайтове и магазини на WordPress/WooCommerce — бързи, сигурни и лесни за управление.</p>
+            <div class="service-tags"><span class="tag">WooCommerce</span><span class="tag">Elementor</span><span class="tag">SEO</span></div>
+            <a href="services.html#wordpress" class="service-link">Виж повече <svg viewBox="0 0 24 24" width="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="section" style="padding-block:clamp(2rem,5vw,3.5rem);">
+      <div class="container">
+        <div class="card" style="padding:0;">
+          <div class="grid stats-grid" style="gap:0;">
+            <div class="stat reveal"><b><span data-count="120" data-decimals="0">0</span>+</b><span>Завършени проекта</span></div>
+            <div class="stat reveal d1"><b><span data-count="48" data-decimals="0">0</span></b><span>Щастливи клиента</span></div>
+            <div class="stat reveal d2"><b><span data-count="7" data-decimals="0">0</span>г</b><span>Опит в сектора</span></div>
+            <div class="stat reveal d3"><b><span data-count="99" data-decimals="0">0</span>%</b><span>Удовлетвореност</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head center">
+          <span class="eyebrow reveal">Процес</span>
+          <h2 class="reveal d1" style="margin-top:1rem;">Как работя с теб</h2>
+          <p class="reveal d2">Прозрачен процес в четери стъпки — без изненади, без забавяне.</p>
+        </div>
+        <div class="grid process-grid">
+          <div class="card step reveal">
+            <div class="step-num">01 · ОТКРИВАНЕ</div>
+            <h4>Откриване</h4>
+            <p>Разбирам целта, аудиторията и конкуренцията. Фиксираме обхват и бюджет.</p>
+          </div>
+          <div class="card step reveal d1">
+            <div class="step-num">02 · ДИЗАЙН</div>
+            <h4>Дизайн & Архитектура</h4>
+            <p>Създавам прототип, дизайн система и техническа архитектура за мащаб.</p>
+          </div>
+          <div class="card step reveal d2">
+            <div class="step-num">03 · ИЗГРАЖДАНЕ</div>
+            <h4>Разработка</h4>
+            <p>Кодирам чисто, тествам и ти показвам прогрес всяка седмица.</p>
+          </div>
+          <div class="card step reveal d3">
+            <div class="step-num">04 · РАСТЕЖ</div>
+            <h4>Старт & Поддръжка</h4>
+            <p>Пускаме, измерваме, оптимизираме. Оставам до теб и след старта.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio teaser -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head" style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:1rem;">
+          <div>
+            <span class="eyebrow reveal">Портфолио</span>
+            <h2 class="reveal d1" style="margin-top:1rem;">Избрани проекти</h2>
+          </div>
+          <a href="portfolio.html" class="btn btn-ghost reveal d2" data-magnetic>Всички проекти</a>
+        </div>
+        <div class="grid portfolio-grid">
+          <a href="portfolio.html" class="work reveal">
+            <img src="assets/images/project-ecommerce.jpg" alt="E-commerce проект" loading="lazy" />
+            <span class="work-arrow"><svg viewBox="0 0 24 24" width="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></span>
+            <div class="work-info">
+              <span class="cat">Shopify · E-commerce</span>
+              <h4>Модерен онлайн магазин</h4>
+              <p>Мода аксесоари с +38% конверсии след редизайн.</p>
+            </div>
+          </a>
+          <a href="portfolio.html" class="work reveal d1">
+            <img src="assets/images/project-web3.jpg" alt="Web3 проект" loading="lazy" />
+            <span class="work-arrow"><svg viewBox="0 0 24 24" width="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></span>
+            <div class="work-info">
+              <span class="cat">Solidity · Web3</span>
+              <h4>Блокчейн dashboard</h4>
+              <p>dApp с мост между мрежи и live analytics.</p>
+            </div>
+          </a>
+          <a href="portfolio.html" class="work reveal d2">
+            <img src="assets/images/project-game.jpg" alt="Игрови проект" loading="lazy" />
+            <span class="work-arrow"><svg viewBox="0 0 24 24" width="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></span>
+            <div class="work-info">
+              <span class="cat">Unity · Game</span>
+              <h4>Мобилна 3D игра</h4>
+              <p>Hyper-casual с 200K+ изтегляния за месец.</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head center">
+          <span class="eyebrow reveal">Отзиви</span>
+          <h2 class="reveal d1" style="margin-top:1rem;">Какво казват клиентите</h2>
+        </div>
+        <div class="grid" style="grid-template-columns:1fr;">
+          <div class="grid" style="grid-template-columns:1fr; gap:1.2rem;">
+            <article class="card tcard reveal">
+              <div class="stars">★★★★★</div>
+              <p>„Мартин ни направи сайт, който работи по-бързо от конкурентите ни, и пусна Meta кампания, която донесе реални поръчки още първата седмица.“</p>
+              <div class="who"><span class="avatar">ИП</span><div><b>Иван Петров</b><span>собственик, Tokio Sushi</span></div></div>
+            </article>
+            <article class="card tcard reveal d1">
+              <div class="stars">★★★★★</div>
+              <p>„Свърши смарт договорите и одита за рекордно кратко време. Професионалист от рядка класа в България.“</p>
+              <div class="who"><span class="avatar">МК</span><div><b>Мария Колева</b><span>CTO, BlockPeak</span></div></div>
+            </article>
+            <article class="card tcard reveal d2">
+              <div class="stars">★★★★★</div>
+              <p>„Подреди ни сървърите, Docker и CI/CD. Вече деплойваме без страх. Препоръчвам го горещо.“</p>
+              <div class="who"><span class="avatar">ДС</span><div><b>Димитър Стефанов</b><span>фоундър, Sabson Energy</span></div></div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section">
+      <div class="container">
+        <div class="cta-band reveal">
+          <h2>Готов ли е следващият ти проект?</h2>
+          <p>Разкажи ми какво искаш да постигнеш — ще ти върна план, срок и цена в рамките на 24 часа.</p>
+          <div class="cta-actions">
+            <a href="contact.html" class="btn btn-primary btn-lg" data-magnetic>Започни проект</a>
+            <a href="services.html" class="btn btn-ghost btn-lg" data-magnetic>Разгледай услуги</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand">
+            <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20V6l6 8 6-8v14"/><path d="M21 4v16"/></svg></span>
+            <span>Martin Dimitrov<small>Full-Stack · Digital</small></span>
+          </a>
+          <p>Дигитални решения от идея до растеж. Уеб, маркетинг, игри, блокчейн и сигурност — под един покрив.</p>
+          <div class="socials">
+            <a href="#" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.2.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17 4.6 18 4.9 18 4.9c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1.1.8 2.2v3.3c0 .4.2.7.8.6 4.6-1.5 7.9-5.8 7.9-10.9C23.5 5.7 18.3.5 12 .5z"/></svg></a>
+            <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 2h-17A1.5 1.5 0 0 0 2 3.5v17A1.5 1.5 0 0 0 3.5 22h17a1.5 1.5 0 0 0 1.5-1.5v-17A1.5 1.5 0 0 0 20.5 2zM8 19H5v-9h3v9zM6.5 8.3a1.8 1.8 0 1 1 0-3.6 1.8 1.8 0 0 1 0 3.6zM19 19h-3v-4.7c0-1.1-.4-1.9-1.4-1.9-.8 0-1.2.5-1.4 1.1-.1.2-.1.4-.1.7V19h-3v-9h3v1.3c.4-.6 1.1-1.5 2.7-1.5 2 0 3.5 1.3 3.5 4.1V19z"/></svg></a>
+            <a href="#" aria-label="X"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.2 2H21l-6.5 7.4L22 22h-6.8l-4.7-6.2L4.9 22H2l7-8L2 2h6.9l4.3 5.7L18.2 2zm-1.2 18h1.6L7.1 3.6H5.4L17 20z"/></svg></a>
+            <a href="mailto:hello@martindimitrov.dev" aria-label="Имейл"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5>Навигация</h5>
+          <a href="index.html">Начало</a>
+          <a href="services.html">Услуги</a>
+          <a href="about.html">За мен</a>
+          <a href="portfolio.html">Портфолио</a>
+          <a href="contact.html">Контакт</a>
+        </div>
+        <div class="footer-col">
+          <h5>Услуги</h5>
+          <a href="services.html#web">Уеб разработка</a>
+          <a href="services.html#meta">Meta Ads</a>
+          <a href="services.html#games">Игри</a>
+          <a href="services.html#web3">Смарт договори</a>
+          <a href="services.html#security">Сигурност</a>
+        </div>
+        <div class="footer-col">
+          <h5>Контакт</h5>
+          <a href="mailto:martooowe1@gmail.com">martooowe1@gmail.com</a>
+          <a href="tel:+359876966886">+359 876966886</a>
+          <a href="#">София, България</a>
+          <a href="contact.html">Запази разговор</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year">2025</span> Мартин Генадиев Димитров. Всички права запазени.</span>
+        <span>Направено с внимание към детайла · Pure HTML / CSS / JS</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="to-top" aria-label="Нагоре">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

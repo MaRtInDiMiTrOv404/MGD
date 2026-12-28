@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#111827"/><stop offset="1" stop-color="#374151"/></linearGradient></defs>
+<rect width="800" height="600" fill="url(#g)"/>
+<circle cx="680" cy="90" r="180" fill="#ffffff" opacity="0.12"/><circle cx="90" cy="520" r="150" fill="#000000" opacity="0.15"/>
+<rect x="70" y="80" width="660" height="440" rx="24" fill="#0b1023" opacity="0.55"/>
+<circle cx="115" cy="125" r="9" fill="#f87171"/><circle cx="145" cy="125" r="9" fill="#fbbf24"/><circle cx="175" cy="125" r="9" fill="#34d399"/>
+<text x="400" y="300" font-size="120" text-anchor="middle">🐙</text>
+<text x="400" y="405" font-family="Arial, sans-serif" font-size="44" font-weight="bold" fill="#ffffff" text-anchor="middle">GitHub проекти</text>
+<text x="400" y="455" font-family="Arial, sans-serif" font-size="25" fill="#e5e7eb" text-anchor="middle">Код и експерименти</text>
+</svg>

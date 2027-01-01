@@ -812,7 +812,7 @@ p { color: var(--text-muted); }
   background-clip: text;
   -webkit-text-fill-color: transparent;
 }
-.stat span {
+.stat > span {
   font-size: 0.85rem;
   color: var(--text-dim);
   letter-spacing: 0.04em;
@@ -1430,3 +1430,6 @@ textarea.form-control { resize: vertical; min-height: 130px; }
 
 /* focus visible */
 :focus-visible { outline: 2px solid var(--cyan-bright); outline-offset: 3px; border-radius: 4px; }
+
+.stat b .suffix{font-size:.45em;vertical-align:.35em;margin-left:.08em;}
+.stat b span[data-count]{font-size:inherit;color:inherit;letter-spacing:inherit;}

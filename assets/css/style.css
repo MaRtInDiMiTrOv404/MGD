@@ -1433,3 +1433,5 @@ textarea.form-control { resize: vertical; min-height: 130px; }
 
 .stat b .suffix{font-size:.45em;vertical-align:.35em;margin-left:.08em;}
 .stat b span[data-count]{font-size:inherit;color:inherit;letter-spacing:inherit;}
+
+.stat b{white-space:nowrap;}

@@ -1435,3 +1435,7 @@ textarea.form-control { resize: vertical; min-height: 130px; }
 .stat b span[data-count]{font-size:inherit;color:inherit;letter-spacing:inherit;}
 
 .stat b{white-space:nowrap;}
+
+.service-link{min-height:44px;display:inline-flex;align-items:center;}
+.marquee{overflow:hidden;max-width:100vw;}
+body{overflow-x:hidden;}

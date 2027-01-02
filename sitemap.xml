@@ -1,8 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://martindimitrov404.github.io/MGD/</loc></url>
-  <url><loc>https://martindimitrov404.github.io/MGD/about.html</loc></url>
-  <url><loc>https://martindimitrov404.github.io/MGD/services.html</loc></url>
-  <url><loc>https://martindimitrov404.github.io/MGD/portfolio.html</loc></url>
-  <url><loc>https://martindimitrov404.github.io/MGD/contact.html</loc></url>
+<url><loc>https://martindimitrov404.github.io/MGD/</loc></url>
+<url><loc>https://martindimitrov404.github.io/MGD/services.html</loc></url>
+<url><loc>https://martindimitrov404.github.io/MGD/about.html</loc></url>
+<url><loc>https://martindimitrov404.github.io/MGD/portfolio.html</loc></url>
+<url><loc>https://martindimitrov404.github.io/MGD/contact.html</loc></url>
+<url><loc>https://martindimitrov404.github.io/MGD/blog/db.html</loc></url>
+<url><loc>https://martindimitrov404.github.io/MGD/blog/fullstack.html</loc></url>
+<url><loc>https://martindimitrov404.github.io/MGD/blog/games.html</loc></url>
+<url><loc>https://martindimitrov404.github.io/MGD/blog/klienti-prestizh.html</loc></url>
+<url><loc>https://martindimitrov404.github.io/MGD/blog/linux.html</loc></url>
+<url><loc>https://martindimitrov404.github.io/MGD/blog/meta.html</loc></url>
+<url><loc>https://martindimitrov404.github.io/MGD/blog/security.html</loc></url>
+<url><loc>https://martindimitrov404.github.io/MGD/blog/shopify.html</loc></url>
+<url><loc>https://martindimitrov404.github.io/MGD/blog/web.html</loc></url>
+<url><loc>https://martindimitrov404.github.io/MGD/blog/web3.html</loc></url>
+<url><loc>https://martindimitrov404.github.io/MGD/blog/wordpress.html</loc></url>
 </urlset>

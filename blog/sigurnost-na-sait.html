@@ -1,20 +1,29 @@
 <!DOCTYPE html><html lang="bg"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Как да пазите сайта и клиентите си — Блог на Мартин Димитров, Варна</title><link rel="canonical" href="https://martindimitrov404.github.io/MGD/blog/sigurnost-na-sait.html"><meta name="description" content="Практична защита на сайт: пароли, актуализации, бекъпи, HTTPS и защита от спам във формите.">
-<link rel="stylesheet" href="../assets/css/style.css"><link rel="stylesheet" href="../assets/css/animations.css"><style>
-body{background:#070b1a;color:#e8ecf8;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.75}
-h1{font-size:clamp(2rem,6vw,3.2rem);line-height:1.1;background:linear-gradient(90deg,#22d3ee,#a78bfa,#38bdf8);-webkit-background-clip:text;background-clip:text;color:transparent}
-h2{color:#fff;font-size:clamp(1.35rem,4vw,1.8rem);margin-top:2.2rem}
-p{color:#b9c2dc;font-size:1.05rem}
-.eyebrow{display:inline-block;padding:.35rem .9rem;border:1px solid rgba(34,211,238,.4);border-radius:999px;color:#22d3ee;letter-spacing:.18em;text-transform:uppercase;font-size:.75rem;background:rgba(34,211,238,.08)}
-.card{background:rgba(17,25,54,.72);border:1px solid rgba(148,184,255,.18);border-radius:26px;padding:1.6rem;box-shadow:0 18px 50px rgba(0,0,0,.35);backdrop-filter:blur(10px)}
-.card h3{color:#fff}.card a{color:#22d3ee;font-weight:700;text-decoration:none}
-.btn{display:inline-flex;align-items:center;min-height:48px;padding:.7rem 1.4rem;border-radius:999px;background:linear-gradient(90deg,#7c3aed,#2563eb,#06b6d4);color:#fff;font-weight:700;text-decoration:none}
-.btn-ghost{background:transparent;border:1px solid rgba(148,184,255,.35)}
+<title>Сигурност на сайта — Блог на Мартин Димитров, Варна</title><link rel="canonical" href="https://martindimitrov404.github.io/MGD/blog/sigurnost-na-sait.html"><meta name="description" content="Пазете данните на клиентите Полезно и изчерпателно от Мартин Димитров, Варна."><style>
+*{box-sizing:border-box}body{margin:0;background:#070b1a;color:#e8ecf8;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.8}
+.top{position:sticky;top:0;z-index:10;background:rgba(7,11,26,.92);backdrop-filter:blur(12px);border-bottom:1px solid rgba(148,184,255,.18)}
+.top-in{max-width:920px;margin:auto;padding:.8rem 1rem;display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.top a{color:#fff;text-decoration:none;font-weight:800}.top nav{display:flex;gap:1rem}.top nav a{color:#b9c2dc;font-weight:600}
+.wrap{max-width:920px;margin:auto;padding:1.2rem 1rem 4rem}.banner{width:100%;border-radius:26px;border:1px solid rgba(148,184,255,.25);margin:1rem 0 1.5rem}
+.eyebrow{display:inline-block;padding:.35rem .9rem;border:1px solid rgba(34,211,238,.4);border-radius:999px;color:#22d3ee;letter-spacing:.16em;text-transform:uppercase;font-size:.75rem;background:rgba(34,211,238,.08)}
+h1{font-size:clamp(2rem,7vw,3.4rem);line-height:1.08;margin:1rem 0;background:linear-gradient(90deg,#22d3ee,#a78bfa,#38bdf8);-webkit-background-clip:text;background-clip:text;color:transparent}
+h2{color:#fff;font-size:clamp(1.4rem,4.5vw,2rem);margin:2.4rem 0 .7rem}h3{color:#fff;margin:1.6rem 0 .4rem}
+p,li{color:#c3cbdf;font-size:1.06rem}.lead{font-size:1.2rem;color:#dbeafe}
+.card{background:rgba(17,25,54,.72);border:1px solid rgba(148,184,255,.18);border-radius:24px;padding:1.3rem;margin:1.2rem 0}
+.check li{margin:.45rem 0}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:.8rem 1.5rem;border-radius:999px;background:linear-gradient(90deg,#7c3aed,#2563eb,#06b6d4);color:#fff;font-weight:800;text-decoration:none;margin:.3rem .3rem .3rem 0}
+.btn-ghost{background:transparent;border:1px solid rgba(148,184,255,.4)}a{color:#22d3ee}
+.toc a{display:block;padding:.55rem 0;text-decoration:none;font-weight:700}
 </style></head>
-<body><main><section class="section"><div class="container" style="max-width:820px;">
-<img src="../assets/images/blog/sigurnost-na-sait.svg" alt="Сигурност на сайта" style="width:100%;border-radius:26px;margin-bottom:1.5rem;border:1px solid rgba(148,184,255,.25)">
-<span class="eyebrow">Блог · Варна</span><h1 style="margin:1rem 0;">Как да пазите сайта и клиентите си</h1><p>Клиентът оставя име и телефон на сайта ви с доверие. Да пазите тези данни е част от услугата, не екстра.</p>
-<h2 style="margin-top:2rem;">Основите</h2><p>HTTPS криптира връзката между клиента и сайта. Силни пароли и двуфакторна защита пазят админ достъпа. Актуализациите затварят известни дупки. Бекъпът е застраховката, когато нещо се счупи.</p><h2 style="margin-top:2rem;">Форми и спам</h2><p>Формата за запитване трябва да приема само нужното, да ограничава спам ботовете и да не показва чужди данни. Запитванията се пазят на едно място с ограничен достъп.</p>
-<h2 style="margin-top:2rem;">Заключение</h2><p>Подреденият сайт е и по-сигурен, и по-лесен за работа всеки ден.</p>
-<h2 style="margin-top:2rem;">Практично и полезно</h2><p>HTTPS, актуализации, ограничени администраторски права, защита на формите от спам и редовни бекъпи са основата. Тествайте възстановяването, не само правенето на копие.</p><p>Свързана тема: <a href="etichno-hakerstvo.html" style="color:#22d3ee;font-weight:700;">Етично хакерство</a></p><p style="margin-top:2rem;"><a class="btn" href="mailto:martooowe1@gmail.com?subject=Запитване: Как да пазите сайта и клиентите си">Запитай Мартин</a> <a class="btn btn-ghost" href="index.html">Всички статии</a></p>
-</div></section></main></body></html>
+<body><header class="top"><div class="top-in"><a href="../index.html">Martin Dimitrov</a><nav><a href="../index.html">Начало</a><a href="index.html">Блог</a><a href="../contact.html">Контакт</a></nav></div></header>
+<main class="wrap"><img class="banner" src="../assets/images/blog/sigurnost-na-sait.svg" alt="Сигурност на сайта">
+<span class="eyebrow">Блог · Варна</span><h1>Сигурност на сайта</h1><p class="lead">Пазете данните на клиентите. HTTPS, актуализации, силни пароли, двуфакторна защита и тествани бекъпи.</p>
+<div class="card toc"><strong>В тази статия</strong><a href="#za-kogo">За кого е</a><a href="#kakvo">Какво включва</a><a href="#stapki">Как протича на практика</a><a href="#greshki">Чести грешки</a><a href="#checklist">Чеклист</a><a href="#faq">Чести въпроси</a></div>
+<h2 id="za-kogo">За кого е</h2><p>За локални бизнеси, фирми и хора във Варна и цяла България, които искат резултат, а не само красива витрина. Темата е важна, когато клиентът сравнява няколко предложения на телефона си и избира това, което разбира най-бързо и на което вярва най-много.</p><p>HTTPS, актуализации, силни пароли, двуфакторна защита и тествани бекъпи. Затова започваме от целта: повече запитвания, повече продажби, по-малко ръчна работа или по-голяма сигурност — и после избираме инструментите.</p>
+<h2 id="kakvo">Какво включва</h2><ul class="check"><li>Ясна цел и измерим резултат още от началото.</li><li>Текст на прост български, без излишен жаргон пред клиента.</li><li>Дизайн удобен на телефон, с големи бутони и бързо зареждане.</li><li>Проверка на живо: линкове, форми, известия и мобилен изглед.</li><li>SEO основа: заглавия, описание, вътрешни линкове и sitemap.</li><li>Поддръжка и следващи стъпки след пускането.</li></ul>
+<h2 id="stapki">Как протича на практика</h2><h3>1. Разговор и цел</h3><p>Уточняваме какво трябва да се случи: обаждане, запитване, поръчка или резервация. Без ясна цел всяка страница става украса.</p><h3>2. План и визия</h3><p>Подреждаме съдържанието така, че клиентът да разбере офертата за секунди: какво, за кого, защо при вас и как да действа.</p><h3>3. Изграждане</h3><p>Прави се работещата версия с реални текстове, снимки и бутони. Проверява се на телефон, защото повечето клиенти идват оттам.</p><h3>4. Пускане и измерване</h3><p>След пускането гледаме реалните запитвания и поправяме най-слабото място първо, вместо да сменяме всичко наведнъж.</p>
+<h2 id="greshki">Чести грешки</h2><ul class="check"><li>Много текст, но нито една ясна причина клиентът да се свърже сега.</li><li>Бавен сайт и малки бутони на телефон.</li><li>Красиви снимки, които не показват реалната услуга или продукт.</li><li>Няма измерване — не се знае кое носи клиенти и кое само харчи пари.</li><li>Формата работи, но никой не вижда запитването навреме.</li></ul>
+<div class="card"><h2 id="checklist" style="margin-top:0">Чеклист</h2><ul class="check"><li>☐ Клиентът разбира офертата за 5 секунди.</li><li>☐ Бутонът за действие се вижда на телефон без търсене.</li><li>☐ Формата е тествана край до край и известието пристига.</li><li>☐ Страницата зарежда бързо и няма хоризонтално местене.</li><li>☐ Има SEO заглавие, описание и линк от навигацията или блога.</li><li>☐ Знаете как ще измерите резултата след пускането.</li></ul></div>
+<h2 id="faq">Чести въпроси</h2><h3>Колко време отнема?</h3><p>Зависи от обхвата. Малка страница или поправка става бързо; цял сайт или система се прави на етапи, с проверка на всеки етап на живо.</p><h3>Трябва ли ми голям бюджет?</h3><p>Не за начало. Започва се с най-важното, което носи клиенти, и се надгражда след реален резултат.</p><h3>Ще мога ли сам да сменям текстове?</h3><p>Да, където е разумно. Оставям ви прост начин за основните промени и обяснявам кое да не пипате.</p>
+<p>Свързана тема: <a href="games.html"><strong>Разработка на игри</strong></a></p>
+<p style="margin-top:2rem"><a class="btn" href="../contact.html">Запитай Мартин</a><a class="btn btn-ghost" href="index.html">Всички статии</a></p>
+</main></body></html>
